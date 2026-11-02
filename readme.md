@@ -31,3 +31,7 @@ Tein kaikki neljä tehtävää
 ##Kertaustehtävät
 
 Tein kaikki yhdeksän tehtävää
+
+##Moduuli 6
+
+Tein kaikki kuusi tehtävää
