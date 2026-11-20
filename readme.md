@@ -35,3 +35,7 @@ Tein kaikki yhdeksän tehtävää
 ##Moduuli 6
 
 Tein kaikki kuusi tehtävää
+
+##Moduuli 7
+
+Tein kaikki 3 tehtävää
