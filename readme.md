@@ -39,3 +39,8 @@ Tein kaikki kuusi tehtävää
 ##Moduuli 7
 
 Tein kaikki 3 tehtävää
+
+##Kertaustehtävät 2
+
+Funktioihin liittyvistä tehtävistä tein tehtävät 1-3.
+Tietorekenteisiin liittyvistä tehtävistä tein tehtävät 1 (laajennettu versio) ja 3
